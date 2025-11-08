@@ -1,0 +1,27 @@
+
+---
+const name = "Iris Karina Alejandra González Espinosa";
+const role = "Directora de Educación Especial · Inclusión, liderazgo y tecnología educativa";
+const email = "iris.gonzalez@jaliscoedu.mx";
+const phone = "333 815 4378";
+const photo = "/src/assets/iris-karina.jpg";
+---
+<section id="inicio" class="bg-gradient-to-br from-iris-100 to-iris-300 py-24">
+  <div class="container grid md:grid-cols-2 gap-10 items-center">
+    <div>
+      <h1 class="text-4xl md:text-5xl font-black text-iris-900 leading-tight">{name}</h1>
+      <p class="mt-2 text-xl text-iris-900/90">{role}</p>
+      <p class="mt-4 text-lg text-iris-900/80">
+        Promuevo proyectos de educación inclusiva, acompaño a equipos docentes y aplico herramientas tecnológicas para mejorar procesos educativos.
+      </p>
+      <div class="mt-8 flex flex-wrap gap-4 items-center">
+        <a href="#contacto" class="btn-primary">Contactar</a>
+        <a href="mailto:{email}" class="inline-flex items-center font-semibold text-iris-800 hover:text-iris-600">{email}</a>
+        <span class="text-iris-800/80">WhatsApp: {phone}</span>
+      </div>
+    </div>
+    <div class="flex md:justify-end justify-center">
+      <img src={photo} alt={name} class="w-56 h-56 rounded-2xl object-cover shadow-xl ring-4 ring-white/70" loading="eager" />
+    </div>
+  </div>
+</section>

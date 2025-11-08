@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+:root{
+  color-scheme: light only;
+}
+/* Tipografía y utilidades */
+.container {
+  @apply max-w-6xl mx-auto px-6;
+}
+.btn-primary {
+  @apply inline-flex items-center rounded-md bg-iris-600 px-5 py-3 font-semibold text-white hover:bg-iris-700 focus:outline-none focus:ring-2 focus:ring-iris-400;
+}
+.section-title {
+  @apply text-3xl font-extrabold tracking-tight text-iris-800;
+}
+.section-subtitle {
+  @apply text-iris-700/80;
+}

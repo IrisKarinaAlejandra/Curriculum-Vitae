@@ -1,0 +1,16 @@
+---
+const links = [
+  { href: '#inicio', label: 'Inicio' },
+  { href: '#perfil', label: 'Perfil' },
+  { href: '#experiencia', label: 'Experiencia' },
+  { href: '#contacto', label: 'Contacto' },
+];
+---
+<nav class="sticky top-0 z-50 backdrop-blur bg-white/70 border-b border-iris-100">
+  <div class="container flex items-center justify-between py-3">
+    <a href="#inicio" class="font-extrabold text-iris-700">Iris · Educación Especial</a>
+    <ul class="hidden md:flex gap-6">
+      {links.map(l => <li><a class="text-iris-800 hover:text-iris-600 font-medium" href={l.href}>{l.label}</a></li>)}
+    </ul>
+  </div>
+</nav>
